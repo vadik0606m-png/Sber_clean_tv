@@ -1,1 +1,0 @@
-# Sber_clean_tv
